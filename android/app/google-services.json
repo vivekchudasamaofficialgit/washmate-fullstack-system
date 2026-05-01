@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "858245021397",
+    "project_id": "washmate-7av",
+    "storage_bucket": "washmate-7av.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:858245021397:android:241035617d4ab9e0316c5c",
+        "android_client_info": {
+          "package_name": "com.washmate.app.washmate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "858245021397-t2bma94lc3eo8t73n8c6779go8inluqn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.washmate.app.washmate",
+            "certificate_hash": "c945982315d1a3f52d368ec785ffc97f3c1879b7"
+          }
+        },
+        {
+          "client_id": "858245021397-jvqoecc6o8mkjv4gh9bqu0ilk51drjqh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPIze6uYL4mBzpYUZ0jfK6ndvrYJVru7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "858245021397-jvqoecc6o8mkjv4gh9bqu0ilk51drjqh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
